@@ -13,7 +13,6 @@ function heroAnimations() {
     const eyebrow = hero.querySelector(".hero-eyebrow");
     const titleLines = hero.querySelectorAll(".hero-title-line");
     const description = hero.querySelector(".hero-description");
-    const actions = hero.querySelector(".hero-actions");
     const pathSystem = hero.querySelector(".hero-path-system");
     const pathStatus = hero.querySelector(".path-status");
     const pathProgress = hero.querySelector(".path-progress");
@@ -29,7 +28,6 @@ function heroAnimations() {
       [
         eyebrow,
         description,
-        actions,
         pathStatus,
         pathProgress,
       ],
@@ -79,8 +77,6 @@ function heroAnimations() {
         "<0.15",
       )
       .to(description, { autoAlpha: 1, y: 0, duration: 0.7 }, "<0.25")
-      .to(actions, { autoAlpha: 1, y: 0, duration: 0.7 }, "<0.15");
-
     // PATH SYSTEM ENTERS
     heroTimeline.to(
       pathSystem,

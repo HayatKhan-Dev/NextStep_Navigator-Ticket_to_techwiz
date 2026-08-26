@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Log in or create your NextStep Navigator account to save bookmarks, track your career quiz results and get personalised guidance.">
+    <meta name="theme-color" content="#00e58b">
+
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/login-page.css">
+    <title>NextStep Navigator | Account Access</title>
+</head>
+
+<body>
+    <div class="container" id="container">
+        <div class="form-container sign-up">
+            <form id="signUpForm">
+                <h1>Create Account</h1>
+                <div class="social-icons">
+                    <a href="javascript:void(0)" class="icon" aria-label="Google sign up"><i class="fa-brands fa-google"></i></a>
+                    <a href="javascript:void(0)" class="icon" aria-label="Facebook sign up"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="javascript:void(0)" class="icon" aria-label="GitHub sign up"><i class="fa-brands fa-github"></i></a>
+                    <a href="javascript:void(0)" class="icon" aria-label="LinkedIn sign up"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+
+                <span>or use your email for registration</span>
+                <input type="text" placeholder="Name" name="name" required>
+                <input type="email" placeholder="Email" name="email" required>
+                <div class="password-wrapper">
+                    <input type="password" placeholder="Password" name="password" required>
+                    <button type="button" class="toggle-password" aria-label="Show password">
+                        <i class="fa-solid fa-eye"></i>
+                    </button>
+                </div>
+                <button type="submit">Sign up</button>
+            </form>
+        </div>
+
+        <div class="form-container sign-in">
+            <form id="signInForm">
+                <h1>Sign In</h1>
+                <div class="social-icons">
+                    <a href="javascript:void(0)" class="icon" aria-label="Google sign in"><i class="fa-brands fa-google"></i></a>
+                    <a href="javascript:void(0)" class="icon" aria-label="Facebook sign in"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="javascript:void(0)" class="icon" aria-label="GitHub sign in"><i class="fa-brands fa-github"></i></a>
+                    <a href="javascript:void(0)" class="icon" aria-label="LinkedIn sign in"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+
+                <span>or use your email password</span>
+                <input type="email" placeholder="Email" name="email" required>
+                <div class="password-wrapper">
+                    <input type="password" placeholder="Password" name="password" required>
+                    <button type="button" class="toggle-password" aria-label="Show password">
+                        <i class="fa-solid fa-eye"></i>
+                    </button>
+                </div>
+                <a href="#" id="forgotPassword">Forgot your password?</a>
+                <button type="submit">Sign In</button>
+            </form>
+        </div>
+
+        <div class="toggle-container">
+            <div class="toggle">
+                <div class="toggle-panel toggle-left">
+                    <h1>Welcome Back!</h1>
+                    <p>Enter your personal details to use all of site features</p>
+                    <button type="button" class="hidden" id="login">Sign In</button>
+                </div>
+                <div class="toggle-panel toggle-right">
+                    <h1>Hello, Friend!</h1>
+                    <p>Register with your personal details to use all of site features</p>
+                    <button type="button" class="hidden" id="register">Sign up</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="toast" class="toast" aria-live="polite" aria-atomic="true"></div>
+
+    <script src="js/login-page.js"></script>
+</body>
+</html>

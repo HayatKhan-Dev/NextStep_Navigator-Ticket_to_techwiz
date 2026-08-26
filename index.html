@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- SEO -->
+    <meta name="description" content="NextStep Navigator helps students explore careers, take an interest quiz, browse a resource library and get admission coaching guidance — all in one place." />
+    <meta name="keywords" content="career guidance, interest quiz, career bank, admission coaching, students, resource library, NextStep Navigator" />
+    <meta name="author" content="NextStep Navigator" />
+    <meta name="theme-color" content="#00e58b" />
+
+    <!-- OPEN GRAPH -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="NextStep Navigator | Your Guide to the Future" />
+    <meta property="og:description" content="Explore careers, take the interest quiz and find the right academic path with NextStep Navigator." />
+    <meta property="og:image" content="assets/favicon-512.png" />
+
+    <!-- FAVICON -->
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png" />
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"/>
+    <title>NextStep Navigator | Your Guide to the Future</title>
+  </head>
+  <body>
+    <!-- header this will not change it will be the same only the main content parts will change  -->
+    <header id="app-header">
+      <div id="topbar">
+        <div class="bar-inner">
+          <a href="#home" class="logo" data-nav="home">
+            <span class="logo-mark">N</span>
+            <span class="logo-text">NextStep<span>Navigator</span>
+            </span>
+          </a>
+
+          <div class="bar-right">
+            <!-- USER CHIP -->
+            <div id="user-chip" class="bar-chip hidden">
+              <span class="dot"></span>
+              <span id="user-chip-name"></span>
+            </div>
+
+            <div class="bar-chip" id="clock-chip">--:--:--</div>
+            <div class="bar-chip" id="geo-chip">Karachi</div>
+            <div class="bar-chip" id="visitor-chip">Visitor #4,663</div>
+            <a class="dummy-btn btn btn-secondary btn-sm" href="login page.html">Log in</a>
+            <a class="dummy-btn btn btn-primary btn-sm" href="login page.html#signup">Sign up</a>
+          </div>
+          <!-- MOBILE MENU -->
+          <button type="button" id="mobile-menu-toggle" class="mobile-menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+
+      <!-- BREADCRUMB -->
+      <div id="breadcrumb-bar">
+        <div class="bar-inner">
+          <div id="breadcrumb">
+            <button type="button" class="breadcrumb-home" data-nav="home">
+              NextStep Navigator
+            </button>
+            <span class="breadcrumb-separator"> / </span>
+            <span class="breadcrumb-current"> Your Guide to the Future </span>
+          </div>
+        </div>
+      </div>
+
+      <!-- DYNAMIC NAVIGATION -->
+      <nav id="mainnav">
+        <div class="nav-inner" id="nav-inner"></div>
+      </nav>
+    </header>
+
+    <!-- main content that will change will stay here don't change it -->
+    <main id="app-main">
+      <!-- everything is created using dynamic loading for the html and there functionality aswell check script.js -->
+    </main>
+
+    <!-- footer this will not change, same on every page -->
+    <footer id="app-footer"></footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+    <script src="js/lenis.min.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>

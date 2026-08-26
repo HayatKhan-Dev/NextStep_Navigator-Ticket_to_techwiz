@@ -350,7 +350,6 @@ function multimediaAnimation() {
       .from(".multimedia-heading .section-eyebrow", { y: 20, opacity: 0, duration: 0.6 }, "-=0.7")
       .from(".multimedia-heading .section-title", { y: 40, opacity: 0, duration: 0.8 }, "-=0.5")
       .from(".multimedia-heading .section-description", { y: 20, opacity: 0, duration: 0.6 }, "-=0.5")
-      .from(".media-filter", { y: 20, opacity: 1, duration: 0.4, stagger: 0.06 }, "-=0.3")
       .from(".multimedia-search", { opacity: 0, x: 20, duration: 0.5 }, "-=0.3")
       .from(".multimedia-card", {
         y: 40, opacity: 0, scale: 0.97, duration: 0.6,

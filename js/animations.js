@@ -379,7 +379,6 @@ function successStoriesAnimation() {
       .from(".stories-heading .section-eyebrow", { y: 20, opacity: 0, duration: 0.6 }, "-=0.7")
       .from(".stories-heading .section-title", { y: 40, opacity: 0, duration: 0.8 }, "-=0.5")
       .from(".stories-heading .section-description", { y: 20, opacity: 0, duration: 0.6 }, "-=0.5")
-      .from(".story-filter", { y: 20, opacity: 0, duration: 0.4, stagger: 0.05 }, "-=0.3")
       .from(".story-card", {
         y: 40, opacity: 0, scale: 0.97, duration: 0.6,
         stagger: { amount: 0.6, from: "start" },
@@ -408,7 +407,6 @@ function resourceLibraryAnimation() {
       .from(".resource-heading .section-title", { y: 40, opacity: 0, duration: 0.8 }, "-=0.5")
       .from(".resource-heading .section-description", { y: 20, opacity: 0, duration: 0.6 }, "-=0.5")
       .from(".resource-search", { opacity: 0, x: -20, duration: 0.5 }, "-=0.3")
-      .from(".resource-filter", { y: 20, opacity: 0, duration: 0.4, stagger: 0.05 }, "-=0.3")
       .from(".resource-card", {
         y: 40, opacity: 0, scale: 0.97, duration: 0.6,
         stagger: { amount: 0.6, from: "start" },
